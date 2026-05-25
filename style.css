@@ -1,0 +1,299 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background:  rgb(161, 197, 228);
+  
+}
+
+
+
+.container {
+  border: 1px solid rgb(245, 245, 245); height: 70%;width: 60%;position: absolute;top: 50%;left: 50%;transform: translate(-50%, -50%);
+  border-radius: 50px;
+  background: White;
+}
+.text {
+ border: 1px solid rgb(18, 221, 228); height: 100%;width: 60%;position: absolute;top: 50%;left: 50%;transform: translate(-100%, -50%);
+  border-radius: 150px;
+  background: rgb(18, 221, 228);
+  text-align: center;
+
+  
+}
+.welcome-title {
+  font-size: 50px;
+  margin-top: 200px;
+  color: rgb(255, 255, 255);
+  padding-bottom: 0px;
+}
+span {
+  font-size: 15px;
+  color: rgb(255, 255, 255);
+  margin: 0px;
+  position: absolute;
+  top: 270px;
+  left: 40%;
+  opacity: 0.8;
+  
+}
+.btn1 {
+  text-decoration: none;
+  color: white;
+  background: rgb(18, 221, 228);
+  padding: 10px 20px;
+  border-radius: 30px;
+  position: absolute;
+  top: 350px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 2px solid rgb(255, 255, 255); height: 20px;width: 100px;
+
+}
+.prt2 {
+   position: absolute;
+  top: 10%;
+  right: 10%;
+  color: rgb(0, 0, 0);
+ 
+  
+  
+}
+.inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 29px;
+  outline: none;
+
+}
+.login-title {
+  font-size: 30px;
+  color: rgb(0, 0, 0);
+  text-align: center;
+}
+.login-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+}
+input {
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid rgb(0, 0, 0);
+  width: 400px;height: 20px;
+  margin-bottom: 0px;
+}
+.social-icons {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 40px;
+  color: rgb(250, 0, 0);
+  
+}
+.forget {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  font-size: 15px;
+  opacity: 0.8;
+  text-align: center;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+.btn2 {
+  text-decoration: none;
+  border: 2px solid rgb(255, 255, 255);
+  height: 40px;
+  width: 300px;
+  border-radius: 30px;
+  background: linear-gradient(to right, rgb(248, 248, 248), rgb(33, 211, 243));
+  color: white;
+  margin-left: 60px;
+  margin-bottom: 10px;
+  margin-top: 0px;
+  transform: scale(1.2);
+  
+}
+h3 {
+  text-align: center;
+  color: rgba(0, 0, 0, 0.3);
+  font-size: 15px;
+  margin-bottom: 50px;
+}
+i {
+  transition: transform 0.3s ease;
+  color: rgb(7, 226, 241);
+}
+ i:hover {
+  transform: scale(1.2);
+  transition: transform 0.3s ease;
+}
+/* Responsive design for smaller screens */
+@media (min-width: 500px) and (max-width: 800px) {
+  .container {
+    border: 1px solid rgb(245, 245, 245); height: 80%;width: 80%;
+  }
+  
+  .text {
+    width: 90%;
+    height: auto;
+    padding: 20px;
+    border: 1px solid rgb(68, 218, 245);height: 75vh ; width: 50%;
+    border-radius: 50px;
+  }
+  
+  .welcome-title {
+    font-size: 20px;
+    margin-top: 50px;
+    margin-left: 20px;
+  }
+  
+  .btn1 {
+    width: 150px;
+    padding: 10px;
+    font-size: 14px;
+  }
+  input {
+    width: 100%;
+  }
+  .prt2 {
+    position: absolute;
+    top: 20%;
+    right: 5%;
+    left: 5%;
+    font-size: 14px;
+  }
+  span {
+    font-size: 12px;
+    top: 110px;
+    left: 30%;
+  }
+  .btn1 {
+    width: 30%;
+    padding: 10px;
+    font-size: 14px;
+    margin-left: 0;
+    top: 600px;
+  }
+  .inputs {
+    gap: 20px;
+    width: 50%;
+    margin: 0 auto;
+    top: 50%;
+   
+  }
+  .login-title {
+    gap: 30px;
+    font-size: 40px;
+    color: rgb(245, 248, 250);
+  }
+ .social-icons {
+    gap: 20px;
+    font-size: 30px;
+    margin-right: 0;
+    position: absolute;
+    top: 470px;
+    right: 50px;
+  }
+  h3 {
+    font-size: 12px;
+    margin-bottom: 20px;
+    position: absolute;
+    top: 430px;
+    right: 15px;
+  }
+  .btn2 {
+    width: 30%;
+    padding: 10px;
+    font-size: 14px;
+    margin-left: 0;
+    top: 280px;
+    margin-right: 20px;
+    position: absolute;
+    right: 120px;
+  }
+}
+@media (max-width: 500px) {
+  .container {
+    border: 1px solid rgb(245, 245, 245); height: 80%;width: 90%;
+  }
+  
+  .text {
+    width: 90%;
+    height: auto;
+    padding: 20px;
+    border: 1px solid rgb(68, 218, 245);height: 75vh ; width: 50%;
+    border-radius: 50px;
+  }
+  
+  .welcome-title {
+    font-size: 20px;
+    margin-top: 10px;
+    margin-left: 0px;
+  }
+  
+  .btn1 {
+    width: 150px;
+    padding: 10px;
+    font-size: 14px;
+  position: absolute;
+    top: 600px;
+    left: 50%;
+    transform: translateX(-50%);}
+  input {
+    width: 50%;
+    margin: 0 auto;
+    
+  }
+  .prt2 {
+    position: absolute;
+    top: 20%;
+    right: 5%;
+    left: 5%;
+    font-size: 14px;
+  }
+  span {
+    font-size: 12px;
+    top: 570px;
+    left: 20%;
+  }
+  .btn1 {
+    width: 30%;
+    position: absolute;
+    top: 600px;
+    
+  }
+  .social-icons {
+    gap: 20px;
+    font-size: 30px;
+    margin-right: 0;
+    position: absolute;
+    top: 470px;
+    right: 50px;
+   
+  }
+  h3 {
+    font-size: 12px;
+    margin-bottom: 20px;
+    position: absolute;
+    top: 430px;
+    right: 1px;
+  }
+  .btn2 {
+    width: 30%;
+    padding: 10px;
+    font-size: 14px;
+    margin-left: 0;
+    top: 260px;
+    margin-right: 0px;
+    position: absolute;
+    right: 120px;
+  }
+  .login-title {
+    gap: 30px;
+    font-size: 30px;
+    color: rgb(245, 248, 250);
+    
+  }
+}
